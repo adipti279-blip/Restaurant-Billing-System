@@ -1,0 +1,58 @@
+<html>
+<head>
+<title>Restaurant Billing System</title>
+</head>
+<body>
+<h1>Restaurant Billing System</h1>
+<form action="rbs.php" method="POST">
+<table border="1" cellpadding="5">
+<tr>
+<th>Food Item</th>
+<th>Price(Rs.)</th>
+<th>Quantity</th>
+</tr>
+
+<tr>
+<td>Pizza</td>
+<td><input type="text" name="price1" value="250" readonly></td>
+<td><input type="number" name="qty1" min="0"></td>
+</tr>
+
+<tr>
+<td>Burger</td>
+<td><input type="text" name="price2" value="200" readonly></td>
+<td><input type="number" name="qty2" min="0"></td>
+</tr>
+
+<tr>
+<td>Pasta</td>
+<td><input type="text" name="price3" value="300" readonly></td>
+<td><input type="number" name="qty3" min="0"></td>
+</tr>
+
+<tr>
+<td>Sandwich</td>
+<td><input type="text" name="price4" value="150" readonly></td>
+<td><input type="number" name="qty4" min="0"></td>
+</tr>
+<tr>
+<td>Cold Drink</td>
+<td><input type="text" name="price5" value="80" readonly></td>
+<td><input type="number" name="qty5" min="0"></td>
+</tr>
+<tr>
+<td>Biryani</td>
+<td><input type="text" name="price6" value="600" readonly></td>
+<td><input type="number" name="qty6" min="0"></td>
+</tr>
+</table>
+
+Customer Name:
+<input type="text" name="name" id="name" placeholder="enter name">
+Mobile Number:
+<input type="tel" name="num" id="num" placeholder="enter 10 digit number" pattern="[0-9]{10}" maxlength="10">
+
+<button type="submit" name="bill">bill</button>
+</form>
+</body>
+</html>
